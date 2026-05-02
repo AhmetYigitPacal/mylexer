@@ -1,0 +1,15 @@
+digraph NFA {
+  rankdir=LR;
+  node [shape=circle];
+
+  // Initial state
+  start [shape=point];
+  start -> 0;
+
+  // Accepting states
+  0 [shape=doublecircle];
+
+  // Transitions
+  0 -> 0 [label="a"];
+  0 -> 0 [label="b"];
+}
